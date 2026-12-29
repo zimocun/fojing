@@ -305,6 +305,20 @@ export const BUILTIN_SUTRAS: Sutra[] = [
     chapters: [],
   },
   {
+    id: 'huanyuanguan',
+    title: '修华严奥旨妄尽还源观',
+    shortTitle: '妄尽还源观',
+    translator: '唐华严宗三祖法藏大师著',
+    category: 'lundian',
+    editionNote: '完整全本（7,029字）',
+    intro:
+      '又称《妄尽还原观》，贤首国师法藏大师直指《华严经》核心修证纲要，详明一体、二用、三遍、四德、五止、六观之圆融妙法。',
+    coverColor: 'gold',
+    chapterCount: 1,
+    charCount: 7029,
+    chapters: [],
+  },
+  {
     id: 'rupusa',
     title: '入菩萨行论（菩提行经）',
     shortTitle: '入菩萨行论',

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fojing-pwa-v1';
+const CACHE_NAME = 'fojing-pwa-v2';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
