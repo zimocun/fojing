@@ -1,0 +1,9 @@
+{
+  "appId": "com.fodian.fojing",
+  "appName": "佛经",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#F7F3E9"
+  }
+}

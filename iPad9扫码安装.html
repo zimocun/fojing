@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>佛经 · iPad 9 扫码添加到桌面</title>
+<style>
+  body { font-family: 'PingFang SC','Microsoft YaHei',sans-serif; background:#F7F3E9; color:#1F1E1B; display:flex; align-items:center; justify-content:center; min-height:100vh; margin:0; }
+  .card { background:#fff; border:1.5px solid #D9CEB8; border-radius:24px; padding:32px 36px; max-width:460px; text-align:center; box-shadow:0 12px 32px rgba(0,0,0,.08); }
+  h1 { margin:0 0 8px; font-size:24px; color:#B83B2B; }
+  p { color:#555; font-size:14px; line-height:1.7; }
+  .qr { margin:20px auto; padding:14px; background:#fff; border:1px solid #E2D6BE; border-radius:16px; display:inline-block; }
+  .url { font-family:monospace; font-size:13px; background:#F7F3E9; padding:8px 12px; border-radius:10px; word-break:break-all; color:#2D4654; }
+  ol { text-align:left; font-size:13px; color:#4A463F; line-height:1.85; padding-left:20px; }
+  .tip { margin-top:14px; font-size:12px; color:#756F63; background:#FCFBF7; border:1px solid #E2D6BE; border-radius:12px; padding:10px 12px; text-align:left; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>佛经 · iPad 9 网页版</h1>
+    <p>先双击运行文件夹中的 <b>发布到GitHub并生成iPad二维码.cmd</b>，然后用 iPad 9 相机扫码在 <b>Safari</b> 打开并添加到主屏幕：</p>
+    <div class="qr"><img src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&data=https%3A%2F%2Fzimocun.github.io%2Ffojing%2F" width="240" height="240" alt="QR Code"></div>
+    <div class="url"><a href="https://zimocun.github.io/fojing/" target="_blank">https://zimocun.github.io/fojing/</a></div>
+    <ol>
+      <li>双击运行 <b>发布到GitHub并生成iPad二维码.cmd</b> 完成推送（约 1 分钟部署生效）</li>
+      <li>用 iPad 9 相机扫码并在 <b>Safari</b> 中打开上方网址</li>
+      <li>点击右上角的 <b>分享图标</b> → 选择 <b>「添加到主屏幕」</b></li>
+      <li>桌面即出现「佛经藏阁」朱砂印章图标，横竖屏自适应全屏诵读</li>
+    </ol>
+    <div class="tip"><b>iPad 9 专属适配：</b>支持横竖屏自动切换、100dvh 满屏防遮挡、Apple Pencil 一代防误触手写批注，以及 Service Worker 离线缓存（打开过的经书断网可读）。</div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,175 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+html {
+  font-size: 16.5px;
+  height: 100%;
+}
+
+@media (min-width: 600px) {
+  html {
+    font-size: 18.5px;
+  }
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body, #root {
+  margin: 0;
+  height: 100%;
+  height: 100dvh;
+  font-family: "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+  background-color: #E6DFCF;
+  color: #1F1E1B;
+  overscroll-behavior-y: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* 宣纸微纹理 */
+.paper-texture {
+  background-color: #F7F3E9;
+  background-image:
+    radial-gradient(rgba(181, 137, 58, 0.05) 1px, transparent 0),
+    radial-gradient(rgba(31, 30, 27, 0.03) 1px, transparent 0);
+  background-size: 24px 24px;
+  background-position: 0 0, 12px 12px;
+}
+
+/* 护眼淡绿纸纹 */
+.reader-theme-eye {
+  background-color: #E8F0E5 !important;
+  background-image: none !important;
+  color: #1F2A21 !important;
+}
+
+/* 夜间护眼暗色 */
+.reader-theme-night {
+  background-color: #1C1B18 !important;
+  background-image: none !important;
+  color: #DFD9CC !important;
+}
+
+/* 传统朱砂印章边框 */
+.seal-badge {
+  border: 1.5px solid #B83B2B;
+  color: #B83B2B;
+  box-shadow: inset 0 0 0 1px rgba(184, 59, 43, 0.15);
+}
+
+/* 隐藏滚动条但保留滑动 */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* 拼音注音排版（使用 padding 替代 margin，使相邻字符无缝贴合，划线与高亮完全连续不断线） */
+.sutra-ruby {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: bottom;
+  line-height: 1.12;
+  margin: 0;
+  padding-bottom: 2px;
+}
+
+.sutra-ruby-tight {
+  padding-left: 0.02em;
+  padding-right: 0.02em;
+}
+.sutra-ruby-normal {
+  padding-left: 0.08em;
+  padding-right: 0.08em;
+}
+.sutra-ruby-wide {
+  padding-left: 0.16em;
+  padding-right: 0.16em;
+}
+
+.sutra-ruby-punct {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+.sutra-ruby-py {
+  font-family: "Arial Narrow", "Roboto Condensed", "PingFang SC", system-ui, sans-serif;
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+  user-select: none;
+  -webkit-user-select: none;
+  margin-bottom: 0.08em;
+  white-space: nowrap;
+}
+
+/* 连续无缝高亮底色样式（绝不断裂） */
+.hl-bg-cinnabar {
+  background-color: rgba(184, 59, 43, 0.2);
+}
+.hl-bg-gold {
+  background-color: rgba(181, 137, 58, 0.26);
+}
+.hl-bg-indigo {
+  background-color: rgba(59, 89, 106, 0.22);
+}
+.hl-bg-jade {
+  background-color: rgba(63, 110, 88, 0.22);
+}
+
+/* 连续实线下划线样式（用 border-bottom 替代 text-decoration，彻底消除断线） */
+.hl-ul-cinnabar {
+  box-shadow: inset 0 -2.5px 0 0 #B83B2B;
+}
+.hl-ul-gold {
+  box-shadow: inset 0 -2.5px 0 0 #B5893A;
+}
+.hl-ul-indigo {
+  box-shadow: inset 0 -2.5px 0 0 #3B596A;
+}
+.hl-ul-jade {
+  box-shadow: inset 0 -2.5px 0 0 #3F6E58;
+}
+
+/* 墨水屏高对比无残影模式（适配 Bigme 等墨水屏平板） */
+.eink-mode {
+  background-color: #FFFFFF !important;
+  background-image: none !important;
+  color: #111111 !important;
+}
+.eink-mode * {
+  transition: none !important;
+  animation: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+.eink-mode .paper-texture {
+  background-color: #FFFFFF !important;
+  background-image: none !important;
+}
+.eink-mode .text-ink-400 {
+  color: #4A463F !important;
+}
+.eink-mode .text-ink-500 {
+  color: #33312C !important;
+}
+.eink-mode .border-paper-200,
+.eink-mode .border-paper-300,
+.eink-mode .border-paper-300\/80,
+.eink-mode .border-paper-300\/90 {
+  border-color: #B5AC9B !important;
+}
+.eink-mode .shadow-sm,
+.eink-mode .shadow-md {
+  box-shadow: none !important;
+}
