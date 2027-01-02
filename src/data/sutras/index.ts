@@ -87,6 +87,20 @@ export const BUILTIN_SUTRAS: Sutra[] = [
     chapters: [],
   },
   {
+    id: 'puguangmingzang',
+    title: '大乘离文字普光明藏经',
+    shortTitle: '普光明藏经',
+    translator: '唐中天竺三藏法师地婆诃罗译',
+    category: 'dacheng',
+    editionNote: '完整全本（2,262字）',
+    intro:
+      '胜思惟菩萨启请“善男子”与“菩萨摩诃萨”之妙义，佛宣说离文字相、普光明藏大乘了义法门，文约义丰，受持功德殊胜。',
+    coverColor: 'gold',
+    chapterCount: 1,
+    charCount: 2262,
+    chapters: [],
+  },
+  {
     id: 'lengqie',
     title: '楞伽阿跋多罗宝经',
     shortTitle: '楞伽经',
