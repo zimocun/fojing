@@ -1,0 +1,30 @@
+{
+  "name": "佛经 · 拼音诵读藏经阁",
+  "short_name": "佛经",
+  "description": "宣纸古籍风格佛经拼音版全本阅读软件，内置 28 部完整经典（法华经、楞严经、华严经、大般若经等），支持 iPad 横竖屏翻页、Apple Pencil 批注与 DeepSeek 义理解析",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F7F3E9",
+  "theme_color": "#F7F3E9",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
